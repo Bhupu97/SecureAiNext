@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" role="img" aria-labelledby="title desc">
+  <title id="title">AI defence dashboard</title>
+  <desc id="desc">A simplified dashboard showing protected systems and security analytics.</desc>
+  <rect width="520" height="340" rx="34" fill="#F8F9FA"/>
+  <rect x="48" y="52" width="424" height="236" rx="24" fill="#fff" stroke="#DDE5EA" stroke-width="4"/>
+  <rect x="48" y="52" width="424" height="54" rx="24" fill="#1E2A38"/>
+  <circle cx="90" cy="79" r="8" fill="#A7C7E7"/>
+  <circle cx="116" cy="79" r="8" fill="#E3DAC9"/>
+  <circle cx="142" cy="79" r="8" fill="#6AA84F"/>
+  <path d="M96 224l66-62 56 40 80-86 126 108" fill="none" stroke="#A7C7E7" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="92" y="132" width="92" height="28" rx="14" fill="#E3DAC9"/>
+  <rect x="92" y="178" width="108" height="28" rx="14" fill="#E3DAC9"/>
+  <rect x="312" y="132" width="78" height="78" rx="18" fill="#6AA84F"/>
+  <path d="M339 171l13 14 29-38" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

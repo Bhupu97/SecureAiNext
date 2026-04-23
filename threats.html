@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Threats | SecureAiNext</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Site header and primary navigation -->
+  <header class="site-header">
+    <!-- Decorative browser-style bar used to echo the wireframe presentation -->
+    <div class="browser-bar" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav class="nav-wrap" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="SecureAiNext home">
+        <span class="brand-mark brand-mark-logo" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img" focusable="false">
+            <defs>
+              <linearGradient id="brandShield" x1="8" y1="8" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#a7c7e7"></stop>
+                <stop offset="1" stop-color="#6aa84f"></stop>
+              </linearGradient>
+            </defs>
+            <path d="M24 4l15 6.6v11.2c0 9.5-5.8 17.7-15 21.8-9.2-4.1-15-12.3-15-21.8V10.6L24 4z" fill="#1e2a38"></path>
+            <path d="M24 8.6l11.2 4.9v8.4c0 7.2-4.2 13.6-11.2 17-7-3.4-11.2-9.8-11.2-17v-8.4L24 8.6z" fill="url(#brandShield)"></path>
+            <path d="M24 15l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4-3.9-3.8 5.4-.8L24 15z" fill="#ffffff"></path>
+            <circle cx="15.5" cy="15.5" r="1.6" fill="#ffffff"></circle>
+            <circle cx="32.5" cy="15.5" r="1.6" fill="#ffffff"></circle>
+            <path d="M17 16.2l3.6 3.4M31 16.2l-3.6 3.4" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round"></path>
+          </svg>
+        </span>
+        <span>SecureAiNext</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a class="active" href="threats.html">AI Threats</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">SignUp/Login</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <!-- Intro section frames the main AI-related risks discussed below -->
+    <section class="section page-hero">
+      <div class="fade-up">
+        <span class="eyebrow">Modern AI threats</span>
+        <h1>Attackers are using automation, voice cloning, and smarter deception.</h1>
+        <p class="lead">This page explains the major AI-related threats that organisations must understand before choosing a cyber defence strategy.</p>
+      </div>
+      <div class="mini-visual fade-up">
+        <img src="assets/threats.svg" alt="AI cyber threat network">
+      </div>
+    </section>
+    <!-- Threat cards break down common AI-enabled attack types -->
+    <section class="section">
+      <div class="grid">
+        <article class="card fade-up">
+          <div class="card-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4z"></path>
+              <path d="M4 21a8 8 0 0 1 16 0"></path>
+              <path d="M18 6c1.7 1.1 1.7 4.9 0 6"></path>
+              <path d="M21 4c3 2.6 3 7.4 0 10"></path>
+            </svg>
+          </div>
+          <h3>Deepfake Social Engineering</h3>
+          <p>AI-generated voices, images, and videos can imitate trusted people and trick employees into sharing data or approving payments.</p>
+          <a
+            class="btn secondary card-link"
+            href="https://www.google.com/search?q=deepfake+social+engineering+cybersecurity+threat"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Read more
+          </a>
+        </article>
+        <article class="card fade-up">
+          <div class="card-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M4 6h16v12H4z"></path>
+              <path d="m4 7 8 6 8-6"></path>
+              <path d="M15 15c1.8 2.1 4.4 2.4 5.5.8"></path>
+              <path d="M20.5 15.8v-3.3"></path>
+            </svg>
+          </div>
+          <h3>AI Phishing Emails</h3>
+          <p>Language models can create convincing emails at scale, making spelling mistakes and obvious warning signs less reliable.</p>
+          <a class="btn secondary card-link" href="https://www.google.com/search?q=AI+phishing+emails+cybersecurity+threat" target="_blank" rel="noopener noreferrer">Read more</a>
+        </article>
+        <article class="card fade-up">
+          <div class="card-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M8 8h8v9a4 4 0 0 1-8 0z"></path>
+              <path d="M9 8a3 3 0 0 1 6 0"></path>
+              <path d="M4 13h4"></path>
+              <path d="M16 13h4"></path>
+              <path d="M5 18h3"></path>
+              <path d="M16 18h3"></path>
+              <path d="M10 12h4"></path>
+            </svg>
+          </div>
+          <h3>Automated Malware</h3>
+          <p>Attackers can use automation to scan systems, adapt malware behaviour, and find weaknesses faster than manual testing.</p>
+          <a class="btn secondary card-link" href="https://www.google.com/search?q=automated+malware+cybersecurity+threat" target="_blank" rel="noopener noreferrer">Read more</a>
+        </article>
+        <article class="card fade-up">
+          <div class="card-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <rect x="5" y="10" width="14" height="10" rx="2"></rect>
+              <path d="M8 10V7a4 4 0 0 1 8 0v3"></path>
+              <path d="M12 14v3"></path>
+              <path d="M9 3.5 7.5 2"></path>
+              <path d="M15 3.5 16.5 2"></path>
+            </svg>
+          </div>
+          <h3>Ransomware Targeting</h3>
+          <p>AI can help criminals identify valuable systems and design pressure tactics that make organisations more likely to pay.</p>
+          <a
+            class="btn secondary card-link"
+            href="https://www.google.com/search?q=ransomware+targeting+cybersecurity+threat"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Read more
+          </a>
+        </article>
+        <article class="card highlight fade-up">
+          <div class="card-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <ellipse cx="12" cy="5" rx="7" ry="3"></ellipse>
+              <path d="M5 5v10c0 1.7 3.1 3 7 3s7-1.3 7-3V5"></path>
+              <path d="M5 10c0 1.7 3.1 3 7 3s7-1.3 7-3"></path>
+              <path d="m12 14 1.5 2.5H10.5z"></path>
+            </svg>
+          </div>
+          <h3>Data Poisoning</h3>
+          <p>Manipulated data can damage AI models, leading to incorrect detection results and weaker security decisions.</p>
+          <a class="btn secondary card-link" href="https://www.google.com/search?q=data+poisoning+AI+cybersecurity+threat" target="_blank" rel="noopener noreferrer">Read more</a>
+        </article>
+        <article class="card fade-up">
+          <div class="card-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <circle cx="8" cy="15" r="4"></circle>
+              <path d="m11 12 8-8"></path>
+              <path d="m16 7 3 3"></path>
+              <path d="m14 9 2 2"></path>
+              <path d="M6.5 15h.01"></path>
+            </svg>
+          </div>
+          <h3>Password Guessing</h3>
+          <p>Automated tools can test leaked credentials quickly, so strong passwords and multi-factor authentication are essential.</p>
+          <a
+            class="btn secondary card-link"
+            href="https://www.google.com/search?q=password+guessing+attack+cybersecurity+threat"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Read more
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+  <!-- Shared footer with social links, page links, and support links -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="index.html">SecureAiNext</a>
+        <p class="copyright">Copyright &copy; 2026 SecureAiNext. All rights reserved.</p>
+      </div>
+      <div class="footer-social">
+        <h3>Follow Us On :</h3>
+        <div class="socials" aria-label="Social media links">
+          <a class="instagram" href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24">
+              <rect x="5" y="5" width="14" height="14" rx="4"></rect>
+              <circle cx="12" cy="12" r="3"></circle>
+              <circle cx="16.5" cy="7.5" r="1"></circle>
+            </svg>
+          </a>
+          <a class="facebook" href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24">
+              <path d="M14 8h2V5h-2c-2.2 0-4 1.8-4 4v2H8v3h2v5h3v-5h2.4l.6-3h-3V9c0-.6.4-1 1-1z"></path>
+            </svg>
+          </a>
+          <a class="youtube" href="#" aria-label="YouTube">
+            <svg viewBox="0 0 24 24">
+              <path class="play-icon" d="M9 7l8 5-8 5z"></path>
+            </svg>
+          </a>
+          <a class="x-social" href="#" aria-label="X">
+            <svg viewBox="0 0 24 24">
+              <path d="M6 5l12 14"></path>
+              <path d="M18 5L6 19"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <nav class="footer-links" aria-label="Footer pages">
+        <a href="threats.html">AI Threats</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <nav class="footer-links support-links" aria-label="Support links">
+        <a href="contact.html">Support Us</a>
+        <a href="contact.html">Report an issue</a>
+        <a href="#">Privacy Policy</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

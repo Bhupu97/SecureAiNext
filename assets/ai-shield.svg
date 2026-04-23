@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+  <title id="title">AI cybersecurity shield illustration</title>
+  <desc id="desc">A shield, circuit paths, and floating security cards representing AI protection.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#A7C7E7"/>
+      <stop offset="1" stop-color="#6AA84F"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#1E2A38" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="720" height="520" rx="44" fill="#F8F9FA"/>
+  <path d="M43 384C90 269 162 148 296 129c128-18 192 63 272 38 57-18 91-75 109-121v474H43z" fill="#E3DAC9" opacity=".7"/>
+  <path d="M558 72h70M593 37v70M98 113h78M137 74v78" stroke="#A7C7E7" stroke-width="8" stroke-linecap="round"/>
+  <g filter="url(#shadow)">
+    <path d="M358 86l158 59v111c0 99-62 153-158 188-96-35-158-89-158-188V145z" fill="#1E2A38"/>
+    <path d="M358 129l111 42v83c0 68-39 108-111 139-72-31-111-71-111-139v-83z" fill="url(#g)"/>
+    <path d="M310 257l33 34 73-87" fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="none" stroke="#1E2A38" stroke-width="5" stroke-linecap="round" opacity=".55">
+    <path d="M144 184h90M144 184v74h58"/>
+    <path d="M487 327h92M579 327v-80h-53"/>
+    <path d="M184 363h88M184 363v-55"/>
+    <path d="M528 153h48M576 153v42"/>
+  </g>
+  <g fill="#fff" stroke="#DDE5EA" stroke-width="3">
+    <rect x="72" y="278" width="145" height="86" rx="18"/>
+    <rect x="520" y="202" width="132" height="82" rx="18"/>
+    <rect x="122" y="112" width="112" height="62" rx="16"/>
+  </g>
+  <g fill="#1E2A38" font-family="Arial, sans-serif" font-size="20" font-weight="700">
+    <text x="101" y="314">Detect</text>
+    <text x="546" y="238">Learn</text>
+    <text x="150" y="151">AI</text>
+  </g>
+  <g fill="#6AA84F">
+    <circle cx="173" cy="330" r="8"/>
+    <circle cx="596" cy="252" r="8"/>
+    <circle cx="188" cy="151" r="7"/>
+  </g>
+</svg>

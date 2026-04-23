@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" role="img" aria-labelledby="title desc">
+  <title id="title">Contact support</title>
+  <desc id="desc">A message card connected to support and cybersecurity response icons.</desc>
+  <rect width="520" height="340" rx="34" fill="#A7C7E7"/>
+  <rect x="76" y="84" width="368" height="180" rx="26" fill="#fff"/>
+  <path d="M92 112l168 103 168-103" fill="none" stroke="#1E2A38" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="120" cy="260" r="34" fill="#6AA84F"/>
+  <circle cx="400" cy="260" r="34" fill="#E3DAC9"/>
+  <path d="M108 260h24M120 248v24M386 260h28" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+</svg>
